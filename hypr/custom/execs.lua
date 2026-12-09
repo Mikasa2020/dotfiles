@@ -1,0 +1,6 @@
+hl.on("hyprland.start", function()
+	hl.exec_cmd("systemctl --user start graphical-session.target")
+	hl.exec_cmd("fcitx5")
+	hl.exec_cmd("mihomo-party")
+	hl.exec_cmd("dolphin --daemon")
+end)

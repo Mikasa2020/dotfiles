@@ -1,0 +1,16 @@
+/*
+!/.gitignore
+!/hypr/
+!/nvim/
+!/quickshell/
+!/kitty/
+!/fish/
+!/illogical-impulse/
+**/.git/
+**/*.log
+**/*.bak
+**/*.backup-*
+**/*.before-stow-*
+/fish/fish_variables
+/illogical-impulse/installed_listfile
+/illogical-impulse/installed_true
